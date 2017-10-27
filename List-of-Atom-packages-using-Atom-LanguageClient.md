@@ -1,8 +1,16 @@
 Here are the known Atom packages that are using atom-languageclient today;
 
+## Official packages
+
 - [C#](https://github.com/atom/ide-csharp) based on Omnisharp
 - [Flow](https://github.com/flowtype/ide-flowtype) from Facebook
 - [Java](https://github.com/atom/ide-java) based on Eclipse JDT
 - [PHP](https://github.com/atom/ide-php) based on FelixFBecker
-- [Rust](https://github.com/aergonaut/languageserver-rust)
 - [TypeScript](https://github.com/atom/ide-typescript) based on TypeScript server
+
+## Community packages
+
+- [ide-reason](https://github.com/zaaack/atom-ide-reason) provides OCaml and Reason support using [OCaml Language Server](https://github.com/freebroccolo/ocaml-language-server)
+- [ide-rust](https://github.com/mehcode/atom-ide-rust) provides Rust support using [Rust Language Server](https://github.com/rust-lang-nursery/rls)
+- [ide-vue](https://github.com/rwatts3/atom-ide-vue) provides Vue language support using the [Vue Language Server](https://www.npmjs.com/package/vue-language-server)
+- [ide-python](https://github.com/lgeiger/ide-python) provides Python support via [Python Language Server](https://github.com/palantir/python-language-server)
