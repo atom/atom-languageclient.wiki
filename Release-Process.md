@@ -1,6 +1,6 @@
 ## Steps
 
-1. Pull down the lastest changes from `master` 
+1. Pull down the latest changes from `master` 
 1. Edit CHANGELOG.md to add relevant release notes for changes since the previous release with a corresponding `## N.N.N` section header
 1. Add and commit CHANGELOG.md with message "Updated CHANGELOG for [version in format N.N.N]"
 1. Run `npm run test` and verify that no tests failed
