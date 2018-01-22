@@ -9,7 +9,7 @@
 1. Run `git log -1` and make sure a commit was made for the new version (double-check version in package.json if you like)
 1. If all looks good, run `npm publish` to publish the package
 1. Run `git push --tags` to push the new version tag to GitHub
-1. Go to the atom-language [tags page](https://github.com/atom/atom-languageclient/tags) and click "Add Release Notes" for the tag corresponding to the release you just published
+1. Go to the atom-languageclient [tags page](https://github.com/atom/atom-languageclient/tags) and click "Add Release Notes" for the tag corresponding to the release you just published
 1. Paste the contents of your new CHANGELOG.md section, sans version header, into the "Describe this release" box
 1. Click the "Publish release" button
 1. :tada: 
