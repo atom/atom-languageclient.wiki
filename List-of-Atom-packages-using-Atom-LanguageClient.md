@@ -17,3 +17,4 @@ Here are the known Atom packages that are using atom-languageclient today;
 - [ide-rust](https://github.com/mehcode/atom-ide-rust) provides Rust support using [Rust Language Server](https://github.com/rust-lang-nursery/rls)
 - [ide-vue](https://github.com/rwatts3/atom-ide-vue) provides Vue language support using the [Vue Language Server](https://www.npmjs.com/package/vue-language-server)
 - [ide-powershell](https://github.com/daviwil/ide-powershell) provides PowerShell language support using [PowerShell Editor Services](https://github.com/PowerShell/PowerShellEditorServices)
+- [ide-bash](https://github.com/mads-hartmann/ide-bash) provides Bash language support using [Bash Language Server](https://github.com/mads-hartmann/bash-language-server)
